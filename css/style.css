@@ -7,6 +7,9 @@
 :root {
   --serif-font   : 'Palatino Linotype', Palatino, 'DejaVu Serif', Georgia, serif;
   --serif-weight : normal;
+  --radius-media : 6px;
+  --ease         : cubic-bezier(0.25, 0.1, 0.25, 1);
+  --t-fast       : 0.2s;
 
   /* Light Theme (Default) */
   --bg           : #ffffff;
@@ -63,7 +66,7 @@ body .row {
 a {
   color           : var(--accent);
   text-decoration : none;
-  transition      : opacity 0.2s ease;
+  transition      : opacity var(--t-fast) var(--ease);
 }
 
 a:hover {
@@ -77,17 +80,23 @@ a:hover {
   color      : #fff;
 }
 
+html[data-theme="dark"] ::selection {
+  background : var(--accent);
+  color      : #111;
+}
+
 /* --- Section Layout --- */
 .section-item {
-  padding-top    : 12px;
-  padding-bottom : 12px;
+  padding-top    : 10px;
+  padding-bottom : 10px;
 }
 
 .section-title {
   font-family    : var(--serif-font);
   font-size      : 20px;
   font-weight    : var(--serif-weight);
-  padding-bottom : 10px;
+  padding-bottom : 8px;
+  margin-bottom  : 2px;
   letter-spacing : 0.01em;
 }
 
@@ -99,7 +108,7 @@ a:hover {
 .sec-wrapper {
   margin-top     : -50px;
   padding-top    : 50px;
-  padding-bottom : 30px;
+  padding-bottom : 28px;
 }
 
 /* --- Navigation Bar --- */
@@ -120,12 +129,14 @@ nav {
 .navbar-brand {
   font-weight    : var(--serif-weight);
   font-family    : var(--serif-font);
+  font-size      : 15px;
   letter-spacing : 0.02em;
 }
 
 .navbar-dark .navbar-brand,
 .navbar-dark .navbar-nav .nav-link {
-  color : var(--nav-text);
+  color     : var(--nav-text);
+  font-size : 15px;
 }
 
 .navbar-dark .navbar-nav .nav-link:hover {
@@ -133,7 +144,7 @@ nav {
 }
 
 .navbar-toggler {
-  font-size : 14px;
+  font-size : 15px;
   padding   : 1px 6px;
 }
 
@@ -144,7 +155,35 @@ nav {
 }
 
 .navbar .dropdown-menu {
-  font-size : 14px;
+  font-size        : 15px;
+  background-color : var(--bg);
+  border           : 1px solid var(--border);
+  border-radius    : var(--radius-media);
+  box-shadow       : 0 8px 28px rgba(0, 0, 0, 0.12);
+  padding          : 4px 0;
+  margin-top       : 6px;
+  min-width        : 11rem;
+  z-index          : 1050;
+}
+
+html[data-theme="dark"] .navbar .dropdown-menu {
+  box-shadow : 0 8px 32px rgba(0, 0, 0, 0.55);
+}
+
+.navbar .dropdown-item {
+  width            : 100%;
+  box-sizing       : border-box;
+  padding          : 5px 14px;
+  color            : var(--text);
+  font-size        : 15px;
+  line-height      : 1.45;
+}
+
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+  background-color : var(--bg-alt);
+  color            : var(--text);
+  opacity          : 1;
 }
 
 /* Theme Toggle in Navbar */
@@ -154,9 +193,9 @@ nav {
   cursor       : pointer;
   padding      : 2px 8px;
   color        : var(--nav-text);
-  font-size    : 14px;
+  font-size    : 15px;
   opacity      : 0.8;
-  transition   : opacity 0.2s ease, transform 0.2s ease;
+  transition   : opacity var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
 }
 
 .theme-toggle-btn:hover {
@@ -172,9 +211,8 @@ nav {
   .navbar .nav-item {
     padding-top : 2px;
   }
-  .navbar .dropdown-item {
-    padding-top    : 1px;
-    padding-bottom : 1px;
+  .navbar .dropdown-menu {
+    margin-top : 4px;
   }
 }
 
@@ -185,7 +223,7 @@ nav {
 
 .home-wrapper .picture img {
   width         : 100%;
-  border-radius : 6px;
+  border-radius : var(--radius-media);
 }
 
 @media (min-width: 576px) {
@@ -203,12 +241,19 @@ nav {
   font-weight    : var(--serif-weight);
   font-family    : var(--serif-font);
   letter-spacing : 0.01em;
-  margin-bottom  : 4px;
+  margin-bottom  : 10px;
 }
 
-.home-wrapper .description div {
-  color     : var(--text-muted);
-  font-size : 14px;
+.home-wrapper .description > div {
+  color         : var(--text-muted);
+  font-size     : 14px;
+  line-height   : 1.65;
+  margin-top    : 0;
+  margin-bottom : 0;
+}
+
+.home-wrapper .description > div + div {
+  margin-top : 5px;
 }
 
 @media (min-width: 576px) {
@@ -219,7 +264,7 @@ nav {
 }
 
 .home-wrapper .social-icon {
-  margin-top    : 16px;
+  margin-top    : 14px;
   margin-bottom : 0;
   padding       : 0;
   display       : flex;
@@ -231,21 +276,19 @@ nav {
 }
 
 .home-wrapper .social-icon li a {
-  display       : flex;
-  align-items   : center;
+  display         : inline-flex;
+  align-items     : center;
   justify-content : center;
-  color         : var(--text);
-  font-size     : 13px;
-  width         : 28px;
-  height        : 28px;
-  border-radius : 4px;
-  border        : 1.5px solid var(--icon-border);
-  transition    : border-color 0.2s ease;
+  color           : var(--text);
+  background      : transparent;
+  border          : none;
+  padding         : 2px;
+  transition      : opacity var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
 }
 
 .home-wrapper .social-icon li a:hover {
-  border-color : var(--icon-hover);
-  opacity      : 1;
+  opacity   : 1;
+  transform : translateY(-2px);
 }
 
 .home-wrapper .social-icon .social-svg-icon {
@@ -260,7 +303,7 @@ nav {
 }
 
 .home-wrapper .interests {
-  padding-top   : 20px;
+  padding-top   : 22px;
   margin-bottom : -20px;
 }
 
@@ -274,9 +317,10 @@ nav {
 /* --- Publications --- */
 .pub-wrapper .title a {
   color          : var(--text);
-  font-weight    : var(--serif-weight);
+  font-weight    : 500;
   font-family    : var(--serif-font);
-  font-size      : 15.5px;
+  font-size      : 17px;
+  line-height    : 1.45;
 }
 
 .pub-wrapper .title a:hover {
@@ -313,12 +357,12 @@ nav {
   padding-top    : 10px;
   padding-bottom : 10px;
   width          : 100%;
-  border-radius  : 4px;
+  border-radius  : var(--radius-media);
 }
 
 .pub-wrapper .links {
-  margin-top : 4px;
-  font-size  : 13.5px;
+  margin-top : 6px;
+  font-size  : 14px;
 }
 
 .pub-wrapper .links a {
@@ -331,14 +375,54 @@ nav {
   }
 }
 
-/* --- List Items (Teaching, Services) --- */
-.bio-wrapper li {
-  color       : var(--text);
-  margin-bottom : 4px;
+/* --- Content lists: bio sections + home Current Interests --- */
+.bio-wrapper ul,
+.home-wrapper .interests ul {
+  list-style : none;
+  margin     : 0;
+  padding    : 0;
+}
+
+.bio-wrapper ul li,
+.home-wrapper .interests ul li {
+  position      : relative;
+  padding-left  : 0.85em;
+  margin-bottom : 0.35em;
+  color         : var(--text);
+}
+
+.bio-wrapper ul li:last-child,
+.home-wrapper .interests ul li:last-child {
+  margin-bottom : 0;
+}
+
+/* Absolute bullet keeps normal text flow (grid on li broke wrapping / links) */
+.bio-wrapper ul li::before,
+.home-wrapper .interests ul li::before {
+  content      : '\00B7';
+  position     : absolute;
+  left         : 0;
+  top          : 0;
+  width        : 0.55em;
+  color        : var(--text-muted);
+  font-weight  : 600;
+  line-height  : 1.8;
+  text-align   : center;
 }
 
 .bio-wrapper p {
   color : var(--text);
+}
+
+/* Biography: justified lines (even rag left/right); last line stays natural */
+#bio p {
+  text-align      : justify;
+  text-align-last : left;
+  text-justify    : inter-word;
+  -webkit-hyphens : auto;
+  -ms-hyphens     : auto;
+  hyphens         : auto;
+  overflow-wrap   : break-word;
 }
 
 /* --- Footer --- */
@@ -346,6 +430,6 @@ nav {
   text-align     : center;
   padding        : 40px 0 30px;
   color          : var(--text-muted);
-  font-size      : 13px;
+  font-size      : 14px;
   letter-spacing : 0.02em;
 }
