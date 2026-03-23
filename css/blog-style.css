@@ -4,34 +4,32 @@
 
 /* Theme Variables */
 :root {
-  /* Light Theme (Default) */
   --bg-color: #ffffff;
   --text-color: #2c2c2c;
   --text-color-secondary: #999;
   --heading-color: #000000;
   --nav-bg: #ffffff;
-  --nav-border: #e5e5e5;
-  --nav-shadow: rgba(0, 0, 0, 0.05);
+  --nav-border: #eaeaea;
+  --nav-shadow: rgba(0, 0, 0, 0.04);
   --link-color: #A31F34;
-  --code-bg: #f8f8f8;
+  --code-bg: #f6f6f6;
   --code-border: #e8e8e8;
   --code-text: #24292e;
   --icon-color: #666;
   --icon-hover: #A31F34;
 }
 
-/* Dark Theme */
 [data-theme="dark"] {
-  --bg-color: #1a1a1a;
+  --bg-color: #111111;
   --text-color: #d4d4d4;
-  --text-color-secondary: #888;
+  --text-color-secondary: #777;
   --heading-color: #f0f0f0;
-  --nav-bg: #1f1f1f;
-  --nav-border: #333;
+  --nav-bg: #1a1a1a;
+  --nav-border: #2a2a2a;
   --nav-shadow: rgba(0, 0, 0, 0.3);
   --link-color: #ff6b7a;
-  --code-bg: #2d2d2d;
-  --code-border: #404040;
+  --code-bg: #1e1e1e;
+  --code-border: #333;
   --code-text: #d4d4d4;
   --icon-color: #aaa;
   --icon-hover: #ff6b7a;
@@ -182,6 +180,8 @@ body {
   margin-top: 0;
   background-color: var(--bg-color);
   color: var(--text-color);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'PingFang SC', 'Microsoft YaHei';
+  -webkit-font-smoothing: antialiased;
 }
 
 .blog-container {

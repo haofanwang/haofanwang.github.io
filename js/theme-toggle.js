@@ -1,65 +1,40 @@
-// 主题切换功能
 (function() {
-  const THEME_KEY = 'blog-theme';
-  const LIGHT_THEME = 'light';
-  const DARK_THEME = 'dark';
+  var THEME_KEY = 'site-theme';
+  var LIGHT = 'light';
+  var DARK = 'dark';
+  var btn = document.getElementById('theme-toggle');
+  var html = document.documentElement;
 
-  // 获取元素
-  const themeToggleBtn = document.getElementById('theme-toggle');
-  const htmlElement = document.documentElement;
-
-  // 获取保存的主题或系统偏好
   function getSavedTheme() {
-    const savedTheme = localStorage.getItem(THEME_KEY);
-    if (savedTheme) {
-      return savedTheme;
-    }
-    
-    // 检查系统偏好
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-      return DARK_THEME;
-    }
-    
-    return LIGHT_THEME;
+    var saved = localStorage.getItem(THEME_KEY);
+    if (saved) return saved;
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return DARK;
+    return LIGHT;
   }
 
-  // 应用主题
   function applyTheme(theme) {
-    if (theme === DARK_THEME) {
-      htmlElement.setAttribute('data-theme', 'dark');
-      themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
-      themeToggleBtn.setAttribute('title', '切换到浅色模式');
-    } else {
-      htmlElement.setAttribute('data-theme', 'light');
-      themeToggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
-      themeToggleBtn.setAttribute('title', '切换到深色模式');
+    html.setAttribute('data-theme', theme);
+    if (btn) {
+      btn.innerHTML = theme === DARK
+        ? '<i class="fas fa-sun"></i>'
+        : '<i class="fas fa-moon"></i>';
     }
     localStorage.setItem(THEME_KEY, theme);
   }
 
-  // 切换主题
   function toggleTheme() {
-    const currentTheme = htmlElement.getAttribute('data-theme');
-    const newTheme = currentTheme === DARK_THEME ? LIGHT_THEME : DARK_THEME;
-    applyTheme(newTheme);
+    applyTheme(html.getAttribute('data-theme') === DARK ? LIGHT : DARK);
   }
 
-  // 初始化主题
-  const initialTheme = getSavedTheme();
-  applyTheme(initialTheme);
+  applyTheme(getSavedTheme());
 
-  // 绑定点击事件
-  if (themeToggleBtn) {
-    themeToggleBtn.addEventListener('click', toggleTheme);
-  }
+  if (btn) btn.addEventListener('click', toggleTheme);
 
-  // 监听系统主题变化
   if (window.matchMedia) {
-    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(e) {
       if (!localStorage.getItem(THEME_KEY)) {
-        applyTheme(e.matches ? DARK_THEME : LIGHT_THEME);
+        applyTheme(e.matches ? DARK : LIGHT);
       }
     });
   }
 })();
-

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find . -type f ! -path './.git/*' -exec wc -l {} +)",
+      "WebFetch(domain:haofanwang.github.io)",
+      "WebFetch(domain:www.productarena.co)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"Refactor homepage: clean up project structure and update content:*)"
+    ]
+  }
+}
