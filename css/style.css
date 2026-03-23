@@ -236,8 +236,8 @@ nav {
   justify-content : center;
   color         : var(--text);
   font-size     : 13px;
-  width         : 32px;
-  height        : 32px;
+  width         : 28px;
+  height        : 28px;
   border-radius : 4px;
   border        : 1.5px solid var(--icon-border);
   transition    : border-color 0.2s ease;
@@ -248,9 +248,15 @@ nav {
   opacity      : 1;
 }
 
-.home-wrapper .social-icon .hf-icon {
-  width  : 13px;
-  height : 13px;
+.home-wrapper .social-icon .social-svg-icon {
+  width      : 22px;
+  height     : 22px;
+  object-fit : contain;
+}
+
+/* Monochrome icons (GitHub, X): dark on light, inverted to light on dark */
+[data-theme="dark"] .home-wrapper .social-icon .social-svg-icon--invert-on-dark {
+  filter : invert(1);
 }
 
 .home-wrapper .interests {
