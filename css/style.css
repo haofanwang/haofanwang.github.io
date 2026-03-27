@@ -48,7 +48,7 @@ body {
   line-height : 1.8;
   color       : var(--text);
   background  : var(--bg);
-  margin-top  : 50px;
+  margin-top  : 0;
   font-weight : 400;
   -webkit-font-smoothing: antialiased;
 }
@@ -87,16 +87,16 @@ html[data-theme="dark"] ::selection {
 
 /* --- Section Layout --- */
 .section-item {
-  padding-top    : 10px;
-  padding-bottom : 10px;
+  padding-top    : 7px;
+  padding-bottom : 7px;
 }
 
 .section-title {
   font-family    : var(--serif-font);
   font-size      : 20px;
   font-weight    : var(--serif-weight);
-  padding-bottom : 8px;
-  margin-bottom  : 2px;
+  padding-bottom : 5px;
+  margin-bottom  : 0;
   letter-spacing : 0.01em;
 }
 
@@ -106,9 +106,9 @@ html[data-theme="dark"] ::selection {
 }
 
 .sec-wrapper {
-  margin-top     : -50px;
-  padding-top    : 50px;
-  padding-bottom : 28px;
+  margin-top     : 0;
+  padding-top    : 26px;
+  padding-bottom : 18px;
 }
 
 /* --- Navigation Bar --- */
@@ -186,25 +186,28 @@ html[data-theme="dark"] .navbar .dropdown-menu {
   opacity          : 1;
 }
 
-/* Theme Toggle in Navbar */
+/* Theme toggle — aligned with https://pingchuan.ma/ (Bootstrap Icons + minimal button) */
 .theme-toggle-btn {
-  background   : transparent;
-  border       : none;
-  cursor       : pointer;
-  padding      : 2px 8px;
-  color        : var(--nav-text);
-  font-size    : 15px;
-  opacity      : 0.8;
-  transition   : opacity var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
+  background  : none;
+  border      : none;
+  cursor      : pointer;
+  padding     : 0;
+  font-size   : 16px;
+  line-height : 1;
+  vertical-align : middle;
+  color       : var(--text);
+  transition  : background-color 0.1s ease-in-out, color 0.1s ease-in-out;
 }
 
-.theme-toggle-btn:hover {
-  opacity   : 1;
-  transform : scale(1.1);
+.theme-toggle-btn:focus,
+.theme-toggle-btn:active {
+  outline    : none;
+  box-shadow : none;
+  border     : none;
 }
 
-.theme-toggle-btn:focus {
-  outline : none;
+.theme-toggle-btn i {
+  pointer-events : none;
 }
 
 @media (max-width: 575.98px) {
@@ -218,22 +221,35 @@ html[data-theme="dark"] .navbar .dropdown-menu {
 
 /* --- Home Section --- */
 .home-wrapper {
-  padding-top : 70px;
+  padding-top : 22px;
+}
+
+/* Same outer column as Biography / Publications so avatar left edge matches section titles */
+.home-intro {
+  display     : flex;
+  flex-wrap   : wrap;
+  align-items : center;
+  gap         : 24px clamp(20px, 5vw, 48px);
+}
+
+.home-wrapper .picture {
+  flex-shrink : 0;
+  text-align  : left;
 }
 
 .home-wrapper .picture img {
+  display       : block;
   width         : 100%;
+  max-width     : 200px;
+  margin-left   : 0;
+  margin-right  : auto;
   border-radius : var(--radius-media);
 }
 
-@media (min-width: 576px) {
-  .home-wrapper .picture img {
-    max-width : 200px;
-  }
-}
-
 .home-wrapper .description {
-  padding-top : 30px;
+  flex       : 1 1 220px;
+  min-width  : 0;
+  padding-top : 0;
 }
 
 .home-wrapper .description .name {
@@ -242,9 +258,27 @@ html[data-theme="dark"] .navbar .dropdown-menu {
   font-family    : var(--serif-font);
   letter-spacing : 0.01em;
   margin-bottom  : 10px;
+  color          : var(--text);
 }
 
-.home-wrapper .description > div {
+.home-wrapper .description .name .name-title {
+  display        : inline;
+  font-size      : inherit;
+  font-weight    : inherit;
+  font-family    : inherit;
+  letter-spacing : inherit;
+  margin         : 0;
+  padding        : 0;
+  border         : 0;
+  line-height    : inherit;
+}
+
+.home-wrapper .description .name .theme-toggle-btn {
+  margin-left : 10px;
+  font-size   : 16px;
+}
+
+.home-wrapper .description > div:not(.name) {
   color         : var(--text-muted);
   font-size     : 14px;
   line-height   : 1.65;
@@ -256,10 +290,10 @@ html[data-theme="dark"] .navbar .dropdown-menu {
   margin-top : 5px;
 }
 
-@media (min-width: 576px) {
-  .home-wrapper .description {
-    padding-top  : 0;
-    padding-left : calc(20px + 5%);
+@media (max-width: 575.98px) {
+  .home-intro {
+    flex-direction : column;
+    align-items    : flex-start;
   }
 }
 
@@ -428,7 +462,7 @@ html[data-theme="dark"] .navbar .dropdown-menu {
 /* --- Footer --- */
 .site-footer {
   text-align     : center;
-  padding        : 40px 0 30px;
+  padding        : 26px 0 22px;
   color          : var(--text-muted);
   font-size      : 14px;
   letter-spacing : 0.02em;

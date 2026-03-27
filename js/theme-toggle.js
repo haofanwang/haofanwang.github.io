@@ -12,13 +12,21 @@
     return LIGHT;
   }
 
+  /* Match Pingchuan Ma: sun = light mode active, moon = dark mode active (Bootstrap Icons). */
+  function setToggleIcon(theme) {
+    if (!btn) return;
+    var icon = btn.querySelector('i');
+    var cls = theme === DARK ? 'bi bi-moon-fill' : 'bi bi-sun-fill';
+    if (icon) {
+      icon.className = cls;
+    } else {
+      btn.innerHTML = '<i class="' + cls + '" aria-hidden="true"></i>';
+    }
+  }
+
   function applyTheme(theme) {
     html.setAttribute('data-theme', theme);
-    if (btn) {
-      btn.innerHTML = theme === DARK
-        ? '<i class="fas fa-sun"></i>'
-        : '<i class="fas fa-moon"></i>';
-    }
+    setToggleIcon(theme);
     localStorage.setItem(THEME_KEY, theme);
   }
 
