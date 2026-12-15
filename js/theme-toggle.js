@@ -1,48 +1,51 @@
-(function() {
-  var THEME_KEY = 'site-theme';
-  var LIGHT = 'light';
-  var DARK = 'dark';
-  var btn = document.getElementById('theme-toggle');
-  var html = document.documentElement;
+(() => {
+  const key = 'site-theme';
+  const system = window.matchMedia('(prefers-color-scheme: dark)');
+  const root = document.documentElement;
+  let preference;
+  let button;
 
-  function getSavedTheme() {
-    var saved = localStorage.getItem(THEME_KEY);
-    if (saved) return saved;
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) return DARK;
-    return LIGHT;
+  try {
+    preference = localStorage.getItem(key);
+  } catch {
+    // A blocked storage API should not disable the switch.
   }
 
-  /* Match Pingchuan Ma: sun = light mode active, moon = dark mode active (Bootstrap Icons). */
-  function setToggleIcon(theme) {
-    if (!btn) return;
-    var icon = btn.querySelector('i');
-    var cls = theme === DARK ? 'bi bi-moon-fill' : 'bi bi-sun-fill';
+  function applyTheme() {
+    const dark = preference ? preference === 'dark' : system.matches;
+    root.dataset.theme = dark ? 'dark' : 'light';
+    if (!button) return;
+
+    // The blog uses a Bootstrap icon, the homepage has inline SVGs.
+    const icon = button.querySelector('i');
     if (icon) {
-      icon.className = cls;
+      icon.className = dark ? 'bi bi-moon-fill' : 'bi bi-sun-fill';
     } else {
-      btn.innerHTML = '<i class="' + cls + '" aria-hidden="true"></i>';
+      button.setAttribute('aria-pressed', String(dark));
     }
   }
 
-  function applyTheme(theme) {
-    html.setAttribute('data-theme', theme);
-    setToggleIcon(theme);
-    localStorage.setItem(THEME_KEY, theme);
-  }
-
-  function toggleTheme() {
-    applyTheme(html.getAttribute('data-theme') === DARK ? LIGHT : DARK);
-  }
-
-  applyTheme(getSavedTheme());
-
-  if (btn) btn.addEventListener('click', toggleTheme);
-
-  if (window.matchMedia) {
-    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(e) {
-      if (!localStorage.getItem(THEME_KEY)) {
-        applyTheme(e.matches ? DARK : LIGHT);
+  function bindButton() {
+    button = document.getElementById('theme-toggle');
+    if (!button) return;
+    button.hidden = false;
+    applyTheme();
+    button.addEventListener('click', () => {
+      preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      applyTheme();
+      try {
+        localStorage.setItem(key, preference);
+      } catch {
+        // Keep the choice for this page only.
       }
     });
+  }
+
+  applyTheme();
+  system.addEventListener('change', applyTheme);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bindButton);
+  } else {
+    bindButton();
   }
 })();

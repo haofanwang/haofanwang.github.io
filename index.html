@@ -1,13 +1,19 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8"/>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Haofan Wang's Homepage">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Haofan Wang</title>
     <meta name="author" content="Haofan Wang">
-
-    <link href="./images/luffy.jpg" rel="icon">
+    <meta name="description" content="Haofan Wang is a Member of Technical Staff at Lovart AI. He previously founded the InstantX Team and worked at Xiaohongshu and Kuaishou.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Haofan Wang · 王浩帆">
+    <meta property="og:description" content="Haofan Wang is a Member of Technical Staff at Lovart AI. He previously founded the InstantX Team and worked at Xiaohongshu and Kuaishou.">
+    <meta property="og:image" content="https://haofanwang.github.io/images/luffy.jpg">
+    <meta property="og:url" content="https://haofanwang.github.io/">
+    <link href="images/luffy.jpg" rel="icon">
+    <script src="js/theme-toggle.js"></script>
+    <link href="css/style.css" rel="stylesheet">
 
     <!-- Google Analytics -->
     <script>
@@ -18,237 +24,236 @@
       ga('create', 'UA-104092499-1', 'auto');
       ga('send', 'pageview');
     </script>
-
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link href="css/fontawesome.min.css" rel="stylesheet">
-    <link href="css/solid.min.css" rel="stylesheet">
-    <link href="css/brands.min.css" rel="stylesheet">
-    <link href="css/academicons.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
-
-    <title>Haofan Wang</title>
   </head>
-  <body>
-    <div class="container-fluid">
+  <body class="homepage" id="home">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <!-- Tabler Icons, MIT license in images/tabler-LICENSE.txt -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+      <defs>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" /></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" /></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" /><path d="M3 7l9 6l9 -6" /></symbol>
+        <symbol id="i-school" viewBox="0 0 24 24"><path d="M22 9l-10 -4l-10 4l10 4l10 -4v6" /><path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4" /></symbol>
+        <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M6 9l6 6l6 -6" /></symbol>
+        <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M17 7l-10 10" /><path d="M8 7l9 0l0 9" /></symbol>
+        <symbol id="i-world" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M3.6 9h16.8" /><path d="M3.6 15h16.8" /><path d="M11.5 3a17 17 0 0 0 0 18" /><path d="M12.5 3a17 17 0 0 1 0 18" /></symbol>
+        <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M14 3v4a1 1 0 0 0 1 1h4" /><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z" /><path d="M9 9l1 0" /><path d="M9 13l6 0" /><path d="M9 17l6 0" /></symbol>
+        <symbol id="i-code" viewBox="0 0 24 24"><path d="M7 8l-4 4l4 4" /><path d="M17 8l4 4l-4 4" /><path d="M14 4l-4 16" /></symbol>
+        <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3l8 4.5l0 9l-8 4.5l-8 -4.5l0 -9l8 -4.5" /><path d="M12 12l8 -4.5" /><path d="M12 12l0 9" /><path d="M12 12l-8 -4.5" /></symbol>
+        <symbol id="i-presentation" viewBox="0 0 24 24"><path d="M3 4l18 0" /><path d="M4 4v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-10" /><path d="M12 16l0 4" /><path d="M9 20l6 0" /><path d="M8 12l3 -3l2 2l3 -3" /></symbol>
+        <symbol id="i-news" viewBox="0 0 24 24"><path d="M16 6h3a1 1 0 0 1 1 1v11a2 2 0 0 1 -4 0v-13a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1v12a3 3 0 0 0 3 3h11" /><path d="M8 8l4 0" /><path d="M8 12l4 0" /><path d="M8 16l4 0" /></symbol>
+        <symbol id="i-github-logo" viewBox="83 7398 22 22" stroke="none" fill="currentColor"><path d="M94,7399 C99.523,7399 104,7403.59 104,7409.253 C104,7413.782 101.138,7417.624 97.167,7418.981 C96.66,7419.082 96.48,7418.762 96.48,7418.489 C96.48,7418.151 96.492,7417.047 96.492,7415.675 C96.492,7414.719 96.172,7414.095 95.813,7413.777 C98.04,7413.523 100.38,7412.656 100.38,7408.718 C100.38,7407.598 99.992,7406.684 99.35,7405.966 C99.454,7405.707 99.797,7404.664 99.252,7403.252 C99.252,7403.252 98.414,7402.977 96.505,7404.303 C95.706,7404.076 94.85,7403.962 94,7403.958 C93.15,7403.962 92.295,7404.076 91.497,7404.303 C89.586,7402.977 88.746,7403.252 88.746,7403.252 C88.203,7404.664 88.546,7405.707 88.649,7405.966 C88.01,7406.684 87.619,7407.598 87.619,7408.718 C87.619,7412.646 89.954,7413.526 92.175,7413.785 C91.889,7414.041 91.63,7414.493 91.54,7415.156 C90.97,7415.418 89.522,7415.871 88.63,7414.304 C88.63,7414.304 88.101,7413.319 87.097,7413.247 C87.097,7413.247 86.122,7413.234 87.029,7413.87 C87.029,7413.87 87.684,7414.185 88.139,7415.37 C88.139,7415.37 88.726,7417.2 91.508,7416.58 C91.513,7417.437 91.522,7418.245 91.522,7418.489 C91.522,7418.76 91.338,7419.077 90.839,7418.982 C86.865,7417.627 84,7413.783 84,7409.253 C84,7403.59 88.478,7399 94,7399"/></symbol>
+        <symbol id="i-linkedin-logo" viewBox="0 0 24 24" stroke="none" fill="currentColor"><path d="M17 2a5 5 0 0 1 5 5v10a5 5 0 0 1 -5 5h-10a5 5 0 0 1 -5 -5v-10a5 5 0 0 1 5 -5zm-9 8a1 1 0 0 0 -1 1v5a1 1 0 0 0 2 0v-5a1 1 0 0 0 -1 -1m6 0a3 3 0 0 0 -1.168 .236l-.125 .057a1 1 0 0 0 -1.707 .707v5a1 1 0 0 0 2 0v-3a1 1 0 0 1 2 0v3a1 1 0 0 0 2 0v-3a3 3 0 0 0 -3 -3m-6 -3a1 1 0 0 0 -.993 .883l-.007 .127a1 1 0 0 0 1.993 .117l.007 -.127a1 1 0 0 0 -1 -1" /></symbol>
+        <symbol id="i-x-logo" viewBox="0 0 24 24" stroke="none" fill="currentColor"><path d="M8.267 3a1 1 0 0 1 .73 .317l.076 .092l4.274 5.828l5.946 -5.944a1 1 0 0 1 1.497 1.32l-.083 .094l-6.163 6.162l6.262 8.54a1 1 0 0 1 -.697 1.585l-.109 .006h-4.267a1 1 0 0 1 -.73 -.317l-.076 -.092l-4.276 -5.829l-5.944 5.945a1 1 0 0 1 -1.497 -1.32l.083 -.094l6.161 -6.163l-6.26 -8.539a1 1 0 0 1 .697 -1.585l.109 -.006h4.267z" /></symbol>
+        <symbol id="i-data" viewBox="0 0 24 24"><path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" /><path d="M4 6v6a8 3 0 0 0 16 0v-6" /><path d="M4 12v6a8 3 0 0 0 16 0v-6" /></symbol>
+      </defs>
+    </svg>
 
-      <!-- Home -->
-      <div class="sec-wrapper home-wrapper" id="home">
-        <div class="container-fluid">
-          <div class="row">
-            <div class="col col-wrapper">
-              <div class="home-intro">
-                <div class="picture">
-                  <img src="images/luffy.jpg" alt="Haofan Wang">
-                </div>
-                <div class="description">
-                  <div class="name">
-                    <h1 class="name-title">Haofan Wang</h1>
-                    <button id="theme-toggle" class="theme-toggle-btn" type="button" data-bs-theme-value="toggle" title="Toggle theme" aria-label="Toggle dark/light theme">
-                      <i class="bi bi-sun-fill" aria-hidden="true"></i>
-                    </button>
-                  </div>
-                  <div>Member of Technical Staff, Lovart AI</div>
-                  <div>haofanwang.ai (at) gmail.com</div>
-                  <ul class="social-icon">
-                    <li><a title="Google Scholar" href="https://scholar.google.com/citations?hl=en&user=EaMsuB0AAAAJ"><img class="social-svg-icon" src="images/google-scholar-logo.svg" alt="Google Scholar" aria-hidden="true"></a></li>
-                    <li><a title="LinkedIn" href="https://www.linkedin.com/in/haofan-frank-wang-366782130/"><img class="social-svg-icon" src="images/linkedin-logo.svg" alt="LinkedIn" aria-hidden="true"></a></li>
-                    <li><a title="GitHub" href="https://github.com/haofanwang"><img class="social-svg-icon social-svg-icon--invert-on-dark" src="images/github-logo.svg" alt="GitHub" aria-hidden="true"></a></li>
-                    <li><a title="Twitter" href="https://twitter.com/Haofan_Wang"><img class="social-svg-icon social-svg-icon--invert-on-dark" src="images/x-logo.svg" alt="Twitter" aria-hidden="true"></a></li>
-                    <li><a title="Hugging Face" href="https://huggingface.co/wanghaofan/"><img class="social-svg-icon" src="images/hf-logo.svg" alt="Hugging Face" aria-hidden="true"></a></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
+    <main class="page-width" id="main">
+      <section class="home-intro" id="bio" aria-labelledby="name">
+        <h1 id="name">Haofan Wang <span lang="zh-Hans">王浩帆</span></h1>
+        <div class="picture">
+          <img src="images/luffy.jpg" width="940" height="940" alt="Haofan’s illustrated avatar">
         </div>
-      </div>
-
-      <!-- Biography -->
-      <div class="sec-wrapper bio-wrapper" id="bio">
-        <div class="container-fluid">
-          <div class="row">
-            <div class="col col-wrapper">
-              <div class="section-title">Biography</div>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col col-wrapper">
-              <p>
-                Haofan Wang (王浩帆) is a Member of Technical Staff at <a href="https://www.lovart.ai">Lovart AI</a>.
-                He founded <a href="https://huggingface.co/InstantX">InstantX Team</a> for open-sourcing.
-                <!-- He maintains <a href="https://www.productarena.co/">Product Arena</a>. -->
-                Previously, he worked at Xiaohongshu and Kuaishou.
-                He obtained master's degree from <a href="https://www.ece.cmu.edu">Carnegie Mellon University</a>.
-                He visited the <a href="https://cemse.kaust.edu.sa/ivul">Image and Video Understanding Laboratory (IVUL)</a> at KAUST in 2020 and the <a href="https://cs.rice.edu/~xh37/research.html">DATA Lab</a> at Texas A&M University in 2019.
-                He studied at UC Berkeley in 2017 as a visiting student and worked as a research assistant at <a href="https://rise.cs.berkeley.edu/">Berkeley RISE Lab</a> on <a href="https://github.com/ucbrise/clipper">Clipper</a>.
-                He also spent time at OpenMined, RealAI, Everspry, Horizon Robotics, and the Institute of Software at the Chinese Academy of Sciences.
-                His highlighted works include <a href="https://easycontrolproj.github.io/">EasyControl</a>, <a href="https://instantstyle.github.io/">InstantStyle</a>, <a href="https://instantid.github.io/">InstantID</a>, and <a href="https://openaccess.thecvf.com/content_CVPRW_2020/html/w1/Wang_Score-CAM_Score-Weighted_Visual_Explanations_for_Convolutional_Neural_Networks_CVPRW_2020_paper.html">Score-CAM</a>.
-                <!-- He was born in <a href="https://en.wikipedia.org/wiki/Yongzhou">Yongzhou, Hunan</a>. -->
-             </p>
-            </div>
-          </div>
+        <button id="theme-toggle" class="icon-button" type="button" aria-label="Dark mode" title="Toggle dark mode" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <div class="description">
+          <p>I’m a Member of Technical Staff at <a href="https://www.lovart.ai">Lovart AI</a>.</p>
+          <p>Previously, I founded the <a href="https://huggingface.co/InstantX">InstantX Team</a> and worked at Xiaohongshu and Kuaishou. I earned my master’s degree from <a href="https://www.ece.cmu.edu">Carnegie Mellon University</a>.</p>
+          <details>
+            <summary>More about me <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+            <p>My selected work includes <a href="https://easycontrolproj.github.io/">EasyControl</a>, <a href="https://instantstyle.github.io/">InstantStyle</a>, <a href="https://instantid.github.io/">InstantID</a>, and <a href="https://openaccess.thecvf.com/content_CVPRW_2020/html/w1/Wang_Score-CAM_Score-Weighted_Visual_Explanations_for_Convolutional_Neural_Networks_CVPRW_2020_paper.html">Score-CAM</a>.</p>
+            <p>I visited the <a href="https://cemse.kaust.edu.sa/ivul">Image and Video Understanding Laboratory (IVUL)</a> at KAUST in 2020 and the <a href="https://cs.rice.edu/~xh37/research.html">DATA Lab</a> at Texas A&amp;M University in 2019. In 2017, I was a visiting student at UC Berkeley and worked on <a href="https://github.com/ucbrise/clipper">Clipper</a> as a research assistant at <a href="https://rise.cs.berkeley.edu/">Berkeley RISE Lab</a>.</p>
+            <p>I also spent time at OpenMined, RealAI, Everspry, Horizon Robotics, and the Institute of Software at the Chinese Academy of Sciences.</p>
+          </details>
+          <!-- He maintains <a href="https://www.productarena.co/">Product Arena</a>. -->
+          <!-- He was born in <a href="https://en.wikipedia.org/wiki/Yongzhou">Yongzhou, Hunan</a>. -->
         </div>
-      </div>
+        <div class="contact">
+          <a class="email" href="mailto:haofanwang.ai&#64;gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>haofanwang.ai&#64;gmail.com</a>
+          <ul class="social-icon" aria-label="Profiles">
+            <li><a title="Google Scholar" href="https://scholar.google.com/citations?hl=en&amp;user=EaMsuB0AAAAJ" aria-label="Google Scholar"><svg class="icon" aria-hidden="true"><use href="#i-school"/></svg>Google Scholar</a></li>
+            <li><a title="GitHub" href="https://github.com/haofanwang"><svg class="icon" aria-hidden="true"><use href="#i-github-logo"/></svg>GitHub</a></li>
+            <li><a title="LinkedIn" href="https://www.linkedin.com/in/haofan-frank-wang-366782130/"><svg class="icon" aria-hidden="true"><use href="#i-linkedin-logo"/></svg>LinkedIn</a></li>
+            <li><a class="x-profile" title="X (@Haofan_Wang)" aria-label="X" href="https://x.com/Haofan_Wang"><svg class="icon" aria-hidden="true"><use href="#i-x-logo"/></svg></a></li>
+            <li><a title="Hugging Face" href="https://huggingface.co/wanghaofan/"><img class="hf" src="images/hf-logo.svg" width="24" height="24" alt="">Hugging Face</a></li>
+          </ul>
+        </div>
+      </section>
 
-      <!-- Publications -->
-      <div class="sec-wrapper pub-wrapper" id="pub">
-        <div class="container-fluid">
-          <div class="row">
-            <div class="col col-wrapper">
-              <div class="section-title">Selected Publications</div>
-            </div>
-          </div>
-
-          <div class="row align-items-center section-item">
-            <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
-              <div class="figure">
-                <a href="https://showlab.github.io/OmniPSD/"><img src="https://showlab.github.io/OmniPSD/media/method.png" alt="OmniPSD"></a>
-              </div>
-            </div>
-            <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
-              <div class="title"><a href="https://showlab.github.io/OmniPSD/">OmniPSD: Layered PSD Generation with Diffusion Transformer</a></div>
-              <div class="authors">
-                <a href="https://scholar.google.com.hk/citations?hl=zh-CN&user=TvdVuAYAAAAJ">Cheng Liu</a>,
-                <a href="https://scholar.google.com.hk/citations?user=L2YS0jgAAAAJ">Yiren Song</a>,
-                <me>Haofan Wang</me>, and
-                <a href="https://sites.google.com/view/showlab">Mike Zheng Shou</a>.
-              </div>
+      <section class="pub-wrapper" id="pub" aria-labelledby="publications">
+        <h2 class="section-heading" id="publications">
+          <a href="https://scholar.google.com/citations?hl=en&amp;user=EaMsuB0AAAAJ" title="View all publications on Google Scholar">Selected Publications <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </h2>
+        <p id="author-note"><span aria-hidden="true">*</span> Corresponding author.</p>
+        <!-- Thumbnails from showlab.github.io/OmniPSD/media/result1.png and
+             postercopilot.github.io/static/images/multi_round_2.png show details of
+             the project results. EasyControl uses the original project teaser.
+             The remaining previews are web versions of the figures in images/. -->
+        <div class="papers">
+          <article class="section-item" id="mtvedit-bench">
+            <!-- Show the six examples from mtvedit-bench.github.io/assets/images/preview.jpg in two rows. -->
+            <a class="figure edit-sequence" href="https://mtvedit-bench.github.io/" aria-label="MTVEdit-Bench project">
+              <img src="images/papers/mtvedit-bench.webp" width="1080" height="190" alt="Original wooden duck, edited into a rabbit and a fox">
+              <img src="images/papers/mtvedit-bench.webp" width="1080" height="190" alt="The owl, frog and penguin after further edits">
+            </a>
+            <div class="paper-body">
+              <h3 class="title"><a href="https://mtvedit-bench.github.io/">MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing</a></h3>
+              <p class="authors">
+                <time datetime="2026">2026</time>
+                <strong>Haofan Wang</strong>, Song Wu,
+                <a href="https://x.com/AnsonLo3311">Tianyu Lao</a>, and Yichen Gong.
+              </p>
               <div class="links">
-                <a href="https://showlab.github.io/OmniPSD/">[Project]</a>
-                <a href="https://arxiv.org/abs/2512.09247">[Paper]</a>
-                <a href="https://github.com/showlab/OmniPSD">[Code]</a>
+                <a href="https://mtvedit-bench.github.io/"><svg class="icon" aria-hidden="true"><use href="#i-world"/></svg>Project</a>
+                <a href="https://arxiv.org/abs/2612.20174"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg>Paper</a>
+                <a href="https://huggingface.co/datasets/lovartai/MTVEdit-Bench"><svg class="icon" aria-hidden="true"><use href="#i-data"/></svg>Dataset</a>
+                <a href="https://huggingface.co/lovartai/MTVEdit-H3" title="MTVEdit-H3"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg>Model</a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="row align-items-center section-item">
-            <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
-              <div class="figure">
-                <a href="https://postercopilot.github.io/"><img src="https://postercopilot.github.io/static/images/project_train.png" alt="PosterCopilot"></a>
+          <article class="section-item">
+            <a class="figure" href="https://showlab.github.io/OmniPSD/" aria-label="OmniPSD project">
+              <img src="images/papers/omnipsd.webp" width="896" height="456" loading="lazy" alt="A summer poster separated into text, foreground and background layers">
+            </a>
+            <div class="paper-body">
+              <h3 class="title"><a href="https://showlab.github.io/OmniPSD/">OmniPSD: Layered PSD Generation with Diffusion Transformer</a></h3>
+              <p class="authors">
+                <time datetime="2025">2025</time>
+                <a href="https://scholar.google.com.hk/citations?hl=zh-CN&amp;user=TvdVuAYAAAAJ">Cheng Liu</a>,
+                <a href="https://scholar.google.com.hk/citations?user=L2YS0jgAAAAJ">Yiren Song</a>,
+                <strong>Haofan Wang</strong>, and
+                <a href="https://sites.google.com/view/showlab">Mike Zheng Shou</a>.
+              </p>
+              <div class="links">
+                <a href="https://showlab.github.io/OmniPSD/"><svg class="icon" aria-hidden="true"><use href="#i-world"/></svg>Project</a>
+                <a href="https://arxiv.org/abs/2512.09247"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg>Paper</a>
+                <a href="https://github.com/showlab/OmniPSD"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
               </div>
             </div>
-            <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
-              <div class="title"><a href="https://postercopilot.github.io/">PosterCopilot: Toward Layout Reasoning and Controllable Editing for Professional Graphic Design</a></div>
-              <div class="authors">
+          </article>
+
+          <article class="section-item">
+            <a class="figure" href="https://postercopilot.github.io/" aria-label="PosterCopilot project">
+              <img src="images/papers/postercopilot.webp" width="920" height="407" loading="lazy" alt="Three edits to the central figure in a grand opening poster">
+            </a>
+            <div class="paper-body">
+              <h3 class="title"><a href="https://postercopilot.github.io/">PosterCopilot: Toward Layout Reasoning and Controllable Editing for Professional Graphic Design</a></h3>
+              <p class="authors">
+                <time datetime="2025">2025</time>
                 <a href="https://jiazhewei.github.io/">Jiazhe Wei</a>,
                 <a href="https://kiyotakali.github.io/">Ken Li</a>,
                 <a href="https://x.com/AnsonLo3311">Tianyu Lao</a>,
-                <me>Haofan Wang</me>,
-                <a href="https://scholar.google.com/citations?user=8kzzUboAAAAJ&hl=en">Liang Wang</a>,
+                <strong>Haofan Wang</strong>,
+                <a href="https://scholar.google.com/citations?user=8kzzUboAAAAJ&amp;hl=en">Liang Wang</a>,
                 <a href="https://caifeng-shan.github.io/">Caifeng Shan</a>, and
                 <a href="https://chenyangsi.top/">Chenyang Si</a>.
-              </div>
+              </p>
               <div class="links">
-                <a href="https://postercopilot.github.io/">[Project]</a>
-                <a href="https://arxiv.org/abs/2512.04082">[Paper]</a>
-                <a href="https://github.com/JiazheWei/PosterCopilot">[Code]</a>
+                <a href="https://postercopilot.github.io/"><svg class="icon" aria-hidden="true"><use href="#i-world"/></svg>Project</a>
+                <a href="https://arxiv.org/abs/2512.04082"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg>Paper</a>
+                <a href="https://github.com/JiazheWei/PosterCopilot"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="row align-items-center section-item">
-            <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
-              <div class="figure">
-                <a href="https://easycontrolproj.github.io/"><img src="https://easycontrolproj.github.io/static/images/teaser.jpg" alt="EasyControl"></a>
-              </div>
-            </div>
-            <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
-              <div class="title"><a href="https://easycontrolproj.github.io/">EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer</a></div>
-              <div class="authors">
+          <article class="section-item">
+            <a class="figure" href="https://easycontrolproj.github.io/" aria-label="EasyControl project">
+              <img src="images/papers/easycontrol.webp" width="868" height="525" loading="lazy" alt="Image generation with spatial, color and subject controls">
+            </a>
+            <div class="paper-body">
+              <h3 class="title"><a href="https://easycontrolproj.github.io/">EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer</a></h3>
+              <p class="authors">
+                <time datetime="2025">2025</time>
                 <a href="https://openreview.net/profile?id=~Yuxuan_Zhang3">Yuxuan Zhang</a>,
-                <a href="https://scholar.google.com/citations?user=ysQ9sTwAAAAJ&hl=en">Yirui Yuan</a>,
-                <a href="https://scholar.google.com/citations?user=L2YS0jgAAAAJ&hl=en">Yiren Song</a>,
-                <me>Haofan Wang</me>,
+                <a href="https://scholar.google.com/citations?user=ysQ9sTwAAAAJ&amp;hl=en">Yirui Yuan</a>,
+                <a href="https://scholar.google.com/citations?user=L2YS0jgAAAAJ&amp;hl=en">Yiren Song</a>,
+                <strong>Haofan Wang</strong>,
                 <a href="https://openreview.net/profile?id=~Jiaming_Liu7">Jiaming Liu</a>
-              </div>
+              </p>
               <div class="links">
-                <a href="https://easycontrolproj.github.io/">[Project]</a>
-                <a href="https://arxiv.org/pdf/2503.07027">[Paper]</a>
-                <a href="https://github.com/Xiaojiu-z/EasyControl">[Code]</a>
-                <a href="https://huggingface.co/Xiaojiu-Z/EasyControl">[HF]</a>
+                <a href="https://easycontrolproj.github.io/"><svg class="icon" aria-hidden="true"><use href="#i-world"/></svg>Project</a>
+                <a href="https://arxiv.org/pdf/2503.07027"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg>Paper</a>
+                <a href="https://github.com/Xiaojiu-z/EasyControl"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
+                <a href="https://huggingface.co/Xiaojiu-Z/EasyControl"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg>Model</a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="row align-items-center section-item">
-            <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
-              <div class="figure">
-                <a href="https://instantstyle.github.io/"><img src="images/InstantStyle.png" alt="InstantStyle"></a>
-              </div>
-            </div>
-            <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
-              <div class="title"><a href="https://instantstyle.github.io/">InstantStyle: Free Lunch towards Style-Preserving in Text-to-Image Generation</a></div>
-              <div class="authors">
-                <me>Haofan Wang<sup>*</sup></me>,
-                <a href="https://scholar.google.com/citations?user=GaYsdd0AAAAJ&hl=en">Qixun Wang</a>,
+          <article class="section-item">
+            <a class="figure" href="https://instantstyle.github.io/" aria-label="InstantStyle project">
+              <img src="images/papers/instantstyle.webp" width="840" height="473" loading="lazy" alt="Several subjects rendered in three consistent visual styles">
+            </a>
+            <div class="paper-body">
+              <h3 class="title"><a href="https://instantstyle.github.io/">InstantStyle: Free Lunch towards Style-Preserving in Text-to-Image Generation</a></h3>
+              <p class="authors">
+                <time datetime="2024">2024</time>
+                <strong aria-describedby="author-note">Haofan Wang<sup aria-hidden="true">*</sup></strong>,
+                <a href="https://scholar.google.com/citations?user=GaYsdd0AAAAJ&amp;hl=en">Qixun Wang</a>,
                 <a href="https://openreview.net/profile?id=~Baixu1">Xu Bai</a>,
                 <a href="https://openreview.net/profile?id=~Zekui_Qin1">Zekui Qin</a>, and
                 <a href="https://antonioo-c.github.io/">Anthony Chen</a>.
-                <sup>*</sup> Corresponding author.
-              </div>
+              </p>
               <div class="links">
-                <a href="https://instantstyle.github.io/">[Project]</a>
-                <a href="https://arxiv.org/abs/2404.02733">[Paper]</a>
-                <a href="https://github.com/InstantStyle/InstantStyle">[Code]</a>
+                <a href="https://instantstyle.github.io/"><svg class="icon" aria-hidden="true"><use href="#i-world"/></svg>Project</a>
+                <a href="https://arxiv.org/abs/2404.02733"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg>Paper</a>
+                <a href="https://github.com/InstantStyle/InstantStyle"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="row align-items-center section-item">
-            <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
-              <div class="figure">
-                <a href="https://instantid.github.io/"><img src="images/InstantID.png" alt="InstantID"></a>
-              </div>
-            </div>
-            <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
-              <div class="title"><a href="https://instantid.github.io/">InstantID: Zero-shot Identity-Preserving Generation in Seconds</a></div>
-              <div class="authors">
-                <a href="https://scholar.google.com/citations?user=GaYsdd0AAAAJ&hl=en">Qixun Wang</a>,
+          <article class="section-item">
+            <a class="figure" href="https://instantid.github.io/" aria-label="InstantID project">
+              <img src="images/papers/instantid.webp" width="840" height="462" loading="lazy" alt="Reference portraits and stylized variations preserving each identity">
+            </a>
+            <div class="paper-body">
+              <h3 class="title"><a href="https://instantid.github.io/">InstantID: Zero-shot Identity-Preserving Generation in Seconds</a></h3>
+              <p class="authors">
+                <time datetime="2024">2024</time>
+                <a href="https://scholar.google.com/citations?user=GaYsdd0AAAAJ&amp;hl=en">Qixun Wang</a>,
                 <a href="https://openreview.net/profile?id=~Baixu1">Xu Bai</a>,
-                <me>Haofan Wang<sup>*</sup></me>,
+                <strong aria-describedby="author-note">Haofan Wang<sup aria-hidden="true">*</sup></strong>,
                 <a href="https://openreview.net/profile?id=~Zekui_Qin1">Zekui Qin</a>, and
                 <a href="https://antonioo-c.github.io/">Anthony Chen</a>.
-                <sup>*</sup> Corresponding author.
-              </div>
+              </p>
               <div class="links">
-                <a href="https://instantid.github.io/">[Project]</a>
-                <a href="https://arxiv.org/abs/2401.07519">[Paper]</a>
-                <a href="https://github.com/InstantID/InstantID">[Code]</a>
-                <a href="https://x.com/ylecun/status/1749564695454085558">[News]</a>
+                <a href="https://instantid.github.io/"><svg class="icon" aria-hidden="true"><use href="#i-world"/></svg>Project</a>
+                <a href="https://arxiv.org/abs/2401.07519"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg>Paper</a>
+                <a href="https://github.com/InstantID/InstantID"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
+                <a href="https://x.com/ylecun/status/1749564695454085558"><svg class="icon" aria-hidden="true"><use href="#i-news"/></svg>News</a>
               </div>
             </div>
-          </div>
+          </article>
 
-          <div class="row align-items-center section-item">
-            <div class="col-xs-12 col-md-3 col-lg-3 col-wrapper">
-              <div class="figure">
-                <a href="http://openaccess.thecvf.com/content_CVPRW_2020/html/w1/Wang_Score-CAM_Score-Weighted_Visual_Explanations_for_Convolutional_Neural_Networks_CVPRW_2020_paper.html"><img src="images/Score-CAM.png" alt="Score-CAM"></a>
-              </div>
-            </div>
-            <div class="col-xs-12 col-md-9 col-lg-9 col-wrapper">
-              <div class="title"><a href="http://openaccess.thecvf.com/content_CVPRW_2020/papers/w1/Wang_Score-CAM_Score-Weighted_Visual_Explanations_for_Convolutional_Neural_Networks_CVPRW_2020_paper.pdf">Score-CAM: Score-Weighted Visual Explanations for Convolutional Neural Networks</a></div>
-              <div class="authors">
-                <me>Haofan Wang</me>,
+          <article class="section-item">
+            <a class="figure" href="http://openaccess.thecvf.com/content_CVPRW_2020/html/w1/Wang_Score-CAM_Score-Weighted_Visual_Explanations_for_Convolutional_Neural_Networks_CVPRW_2020_paper.html" aria-label="Score-CAM on CVF">
+              <img src="images/papers/score-cam.webp" width="840" height="464" loading="lazy" alt="Score-CAM pipeline for visualizing a classifier’s predictions">
+            </a>
+            <div class="paper-body">
+              <h3 class="title"><a href="http://openaccess.thecvf.com/content_CVPRW_2020/papers/w1/Wang_Score-CAM_Score-Weighted_Visual_Explanations_for_Convolutional_Neural_Networks_CVPRW_2020_paper.pdf">Score-CAM: Score-Weighted Visual Explanations for Convolutional Neural Networks</a></h3>
+              <p class="authors">
+                <time datetime="2020">2020</time>
+                <strong>Haofan Wang</strong>,
                 <a href="https://sites.google.com/west.cmu.edu/zifan-wang/home">Zifan Wang</a>,
                 <a href="http://people.tamu.edu/~dumengnan/">Mengnan Du</a>,
                 <a href="http://people.tamu.edu/~nacoyang/">Fan Yang</a>,
                 <a href="https://sm0ckingbird.github.io/ZijianZhang/">Zijian Zhang</a>,
-                <a href="https://scholar.google.com/citations?user=JXRL-rwAAAAJ&hl=en">Sirui Ding</a>,
+                <a href="https://scholar.google.com/citations?user=JXRL-rwAAAAJ&amp;hl=en">Sirui Ding</a>,
                 <a href="https://piotr.mardziel.com/">Piotr Mardziel</a>, and
                 <a href="http://faculty.cs.tamu.edu/xiahu/">Xia (Ben) Hu</a>
-              </div>
+              </p>
               <div class="links">
-                <a href="https://github.com/haofanwang/Score-CAM">[Code]</a>
-                <a href="http://openaccess.thecvf.com/content_CVPRW_2020/papers/w1/Wang_Score-CAM_Score-Weighted_Visual_Explanations_for_Convolutional_Neural_Networks_CVPRW_2020_paper.pdf">[Paper]</a>
-                <a href="https://zifanw.github.io/resource/Score_CAM/slides.pdf">[Slides]</a>
-                <a href="https://mp.weixin.qq.com/s/naS_X8PdKQqveD5hbhMUoQ">[News]</a>
+                <a href="http://openaccess.thecvf.com/content_CVPRW_2020/papers/w1/Wang_Score-CAM_Score-Weighted_Visual_Explanations_for_Convolutional_Neural_Networks_CVPRW_2020_paper.pdf"><svg class="icon" aria-hidden="true"><use href="#i-file-text"/></svg>Paper</a>
+                <a href="https://github.com/haofanwang/Score-CAM"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
+                <a href="https://zifanw.github.io/resource/Score_CAM/slides.pdf"><svg class="icon" aria-hidden="true"><use href="#i-presentation"/></svg>Slides</a>
+                <a href="https://mp.weixin.qq.com/s/naS_X8PdKQqveD5hbhMUoQ"><svg class="icon" aria-hidden="true"><use href="#i-news"/></svg>News</a>
               </div>
             </div>
-          </div>
-
+          </article>
         </div>
-      </div>
+      </section>
 
       <!-- Blogs -->
       <!-- <div class="sec-wrapper bio-wrapper" id="blogs">
@@ -268,59 +273,66 @@
         </div>
       </div> -->
 
-      <!-- Teaching -->
-      <div class="sec-wrapper bio-wrapper" id="teaching">
-        <div class="container-fluid">
-          <div class="row">
-            <div class="col col-wrapper">
-              <div class="section-title">Teaching</div>
+      <section class="resume" id="teaching" aria-labelledby="teaching-title">
+        <h2 id="teaching-title">Teaching</h2>
+        <ul>
+          <li>
+            <time datetime="2024">Spring 2024</time>
+            <div class="course">
+              <h3><a href="https://www.comp.nus.edu.sg/~youy/teach/CS5260.pdf" target="_blank" rel="noopener">CS5260: Neural Networks and Deep Learning II</a></h3>
+              <p>Guest lecturer · National University of Singapore · Prof. <a href="https://www.comp.nus.edu.sg/~youy/">Yang You</a></p>
             </div>
-          </div>
-          <div class="row">
-            <div class="col col-wrapper">
-              <ul>
-                <li>Guest Lecture, <a href="https://www.comp.nus.edu.sg/~youy/teach/CS5260.pdf" target="_blank">CS5260: Neural Networks and Deep Learning II</a>, Prof. <a href="https://www.comp.nus.edu.sg/~youy/">Yang You</a>, Spring 2024, National University of Singapore</li>
-                <li>Teaching Assistant, <a href="https://courses.ece.cmu.edu/18793" target="_blank">18-793 Image and Video Processing</a>, Prof. <a href="http://users.ece.cmu.edu/~saswin/">Aswin C Sankaranarayanan</a>, Summer 2020, Carnegie Mellon University</li>
-              </ul>
+          </li>
+          <li>
+            <time datetime="2020">Summer 2020</time>
+            <div class="course">
+              <h3><a href="https://courses.ece.cmu.edu/18793" target="_blank" rel="noopener">18-793: Image and Video Processing</a></h3>
+              <p>Teaching assistant · Carnegie Mellon University · Prof. <a href="http://users.ece.cmu.edu/~saswin/">Aswin C Sankaranarayanan</a></p>
             </div>
-          </div>
-        </div>
-      </div>
+          </li>
+        </ul>
+      </section>
 
-      <!-- Services -->
-      <div class="sec-wrapper bio-wrapper" id="services">
-        <div class="container-fluid">
-          <div class="row">
-            <div class="col col-wrapper">
-              <div class="section-title">Professional Services</div>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col col-wrapper">
-              <ul>
-                <li>Journal Reviewer: IJCV, TMM, TKDD, AI Communications</li>
-                <li>Conference Reviewer: SIGGRAPH, NeurIPS, ICLR, ICML, CVPR, ICCV, ECCV, ACMMM, XAI4CV@CVPR, PRCV</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
+      <section class="resume" id="services" aria-labelledby="services-title">
+        <h2 id="services-title">Professional Services</h2>
+        <ul>
+          <li>
+            <h3>Journal reviewer</h3>
+            <p>IJCV, TMM, TKDD, AI Communications</p>
+          </li>
+          <li>
+            <h3>Conference reviewer</h3>
+            <p>SIGGRAPH, NeurIPS, ICLR, ICML, CVPR, ICCV, ECCV, ACMMM, XAI4CV@CVPR, PRCV</p>
+          </li>
+        </ul>
+      </section>
 
-      <!-- Career -->
-      <div class="sec-wrapper bio-wrapper" id="career">
-        <div class="container-fluid">
-          <div class="row">
-            <div class="col col-wrapper">
-              <div class="section-title">Career Trajectory</div>
-            </div>
-          </div>
-          <div class="row">
-            <div class="col col-wrapper">
-              <p><a href="https://app.klingai.com/" target="_blank" rel="noopener noreferrer">Kuaishou</a> (2021 &ndash; 2022) &rarr; <a href="https://xiaohongshu.com/" target="_blank" rel="noopener noreferrer">Xiaohongshu</a> (2022 &ndash; 2024) &rarr; <a href="https://www.lovart.ai/home" target="_blank" rel="noopener noreferrer">Lovart AI</a> (2024 &ndash; )</p>
-            </div>
-          </div>
-        </div>
-      </div>
+      <section class="resume" id="career" aria-labelledby="career-title">
+        <h2 id="career-title">Career</h2>
+        <ul>
+          <li>
+            <a href="https://www.kuaishou.com/en" target="_blank" rel="noopener noreferrer">
+              <img src="images/kuaishou.png" width="32" height="32" alt="">
+              <strong>Kuaishou<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></strong>
+              <span>2021 – 2022</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://xiaohongshu.com/" target="_blank" rel="noopener noreferrer">
+              <img src="images/xiaohongshu.png" width="32" height="32" alt="">
+              <strong>Xiaohongshu<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></strong>
+              <span>2022 – 2024</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.lovart.ai/home" target="_blank" rel="noopener noreferrer">
+              <img class="lovart-logo" src="images/lovart.png" width="32" height="32" alt="">
+              <strong>Lovart AI<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></strong>
+              <span>2024 – Present</span>
+            </a>
+          </li>
+        </ul>
+      </section>
 
       <!-- Vibe Projects -->
       <!-- <div class="sec-wrapper bio-wrapper" id="vibe">
@@ -391,17 +403,8 @@
           </div>
         </div>
       </div> -->
+    </main>
 
-      <!-- Footer -->
-      <footer class="site-footer">
-        Copyright &copy; 2026 Haofan Wang
-      </footer>
-
-    </div>
-
-    <script src="js/jquery-3.3.1.slim.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/theme-toggle.js"></script>
+    <footer class="page-width site-footer">&copy; 2026 Haofan Wang</footer>
   </body>
 </html>
